@@ -161,7 +161,6 @@
     "@types/node": "^26.1.2",
     "cross-spawn": "^7.0.6",
     "diff": "^9.0.0",
-    "esbuild": "^0.28.2",
     "mcporter": "^0.12.3",
     "pi-fabric-worker-sdk": "npm:@earendil-works/pi-coding-agent@1.6.1",
     "quickjs-emscripten-core": "^0.32.0",
@@ -181,6 +180,7 @@
     "@earendil-works/pi-durable": ">=1.4.0"
   },
   "devDependencies": {
+    "esbuild": "^0.28.2",
     "gdp-wired": "0.62.0",
     "knip": "^6.29.0",
     "vitest": "^4.1.10"
